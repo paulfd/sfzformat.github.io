@@ -11,6 +11,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://sfz.github.io/assets/samples/CREDITS/</loc>
+         <lastmod>2026-12-28</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://sfz.github.io/extensions/midi_ccs/</loc>
          <lastmod>2026-12-28</lastmod>
          <changefreq>daily</changefreq>
